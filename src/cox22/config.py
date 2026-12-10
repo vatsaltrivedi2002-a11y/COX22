@@ -25,7 +25,6 @@ class Settings(BaseSettings):
 
 
 @lru_cache
-
 def get_settings() -> Settings:
     """Return cached settings for the current process."""
     return Settings()
